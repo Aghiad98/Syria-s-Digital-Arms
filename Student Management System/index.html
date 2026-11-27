@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Student</title>
+</head>
+<body dir="rtl">
+    <header>
+        <div class="title">
+            <h1>إدارة الطلاب</h1>
+            <p>عدد الطلاب : <span class="numberOfStudents">2</span></p>
+        </div>
+        <div class="addStu">
+            <button type="button" class="Add" >+ إضافة طالب جديد </button>
+        </div>
+    </header>
+    <main>
+        <form class="section1 show" dir="rtl">
+            <div class="add_name">
+                <label for="name">الاسم</label>
+                <input type="text" name="name" id="name">
+            </div>
+            <div class="add_email">
+                <label for="email">الايميل</label>
+                <input type="email" id="email" name="email">
+            </div>
+            <div class="add_rate">
+                <label for="rate">المعدل</label>
+                <input type="number" id="rate" name="rate"/>
+            </div>
+            <button class="Add" type="submit" id="addNewName">إضافة</button>
+        </form>
+        <div class="section2">
+            <div class="search s1_input">
+                <label for="search">
+                    البحث عن الطالب بالاسم
+                </label>
+                <input type="search" name="search" id="search" placeholder=" اكتب اسم الطالب ..." dir="rtl">
+            </div>
+            <div class="sort s1_input">
+                <label>
+                    ترتيب حسب  
+                </label>
+                <select name="sort" id="sort" aria-label="." dir="rtl">
+                    <option value="name"> الاسم</option>
+                    <option value="mark">العلامة الأعلى</option>
+                </select>
+            </div>
+            <div class="the_success_students" >
+                <input type="checkbox" name="success" id="success">
+                <label for="success">الناجحون فقط</label>
+            </div>
+        </div>
+
+       <div class="section3">
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>الاسم</th>
+                <th>الإيميل</th>
+                <th>المعدل</th>
+                <th>الإجراءات</th>
+            </tr>
+        </thead>
+
+        <tbody class="students_table">
+
+        </tbody>
+    </table>
+</div>
+        
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>

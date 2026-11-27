@@ -1,0 +1,58 @@
+{
+  "students":[
+    {
+        "id":1,
+        "name" : "Ahmed",
+        "email" :"Ahmed@gmail.com",
+        "Rate" : "80"
+    },
+    {
+        "id":2,
+        "name" : "Aghiad",
+        "email" :"Aghiad@gmail.com",
+        "Rate" : "90"
+    },
+    {
+        "id":3,
+        "name" : "Mohammad",
+        "email" :"Mohammad@gmail.com",
+        "Rate" : "60"
+    },
+    {
+        "id":4,
+        "name" : "Wysam",
+        "email" :"Wysam@gmail.com",
+        "Rate" : "30"
+    },
+    {
+        "id":5,
+        "name" : "Ali",
+        "email" :"Ali@gmail.com",
+        "Rate" : "70"
+    },
+    {
+        "id":6,
+        "name" : "Faten",
+        "email" :"Faten@gmail.com",
+        "Rate" : "55"
+    },
+    {
+        "id":7,
+        "name" : "Raghda",
+        "email" :"Raghda@gmail.com",
+        "Rate" : "70"
+    },
+    {
+        "id":8,
+        "name" : "Ghassan",
+        "email" :"Ghassan@gmail.com",
+        "Rate" : "20"
+    },
+     {
+        "id":9,
+        "name" : "Alia",
+        "email" :"Alia@gmail.com",
+        "Rate" : "98"
+    }
+  ]
+}
