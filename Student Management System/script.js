@@ -23,7 +23,12 @@ const form = document.querySelector(".section1");
 
 const rateForStudent = document.querySelector(".rate");
 
-const deleteStu = document.querySelector(".delete")
+const deleteStu = document.querySelector(".delete");
+
+
+/* number of students */
+
+
 /* Add new name */
 let studentsData = [];
 
@@ -128,7 +133,7 @@ getData()
                 </tr>
                 `
             })
-          
+         countStudents()
         }
  
 async function getData (){
@@ -140,6 +145,7 @@ async function getData (){
         const data = await response.json()
         studentsData = data.students;
         drawItem(studentsData);
+        
      
 
         
@@ -147,6 +153,7 @@ async function getData (){
     }catch(err){
         console.log(err.message)
     }
+    
 }
 function searching(){
     search.addEventListener("input", () => {
@@ -196,6 +203,7 @@ function renderStudents(){
 
      students.innerHTML = "";
     drawItem(filteredStudents);
+    countStudents();
 }
 sort.addEventListener("change", renderStudents);
 success.addEventListener("change", renderStudents);
@@ -210,6 +218,7 @@ function deleteStudent(){
                     return item.id !== studentId
                 })
                 renderStudents()
+           
             }else{
                 return
             }
@@ -250,7 +259,7 @@ function editStudent() {
             form.classList.add("show");
 
               renderStudents()
-
+             
         }
 
     });
@@ -258,3 +267,9 @@ function editStudent() {
 }
 
 editStudent();
+
+
+function countStudents() {
+    numberOfStudents.textContent = studentsData.length;
+}
+
